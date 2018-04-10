@@ -9,3 +9,5 @@ __pycache__/
 .tox
 .cache
 .eggs
+config.bat
+node_modules
