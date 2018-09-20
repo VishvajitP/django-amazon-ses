@@ -12,3 +12,5 @@ __pycache__/
 .pytest_cache/
 .coverage
 coverage.xml
+config.bat
+node_modules
